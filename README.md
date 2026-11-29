@@ -156,6 +156,7 @@ Remote programming internship, writing Java.
 <!-- REPOS:START -->
 | Repo | What's growing | Stack | Live | Updated |
 |:--|:--|:--|:--:|:--:|
+| [**hackndroid**](https://github.com/monishrajax/hackndroid) | — *(fork)* | TypeScript | [open](https://hackndroid-sigma.vercel.app) | 2026‑11‑29 |
 | [**Dont-touch-the-ground**](https://github.com/monishrajax/Dont-touch-the-ground) | Prison-break arcade platformer with multiplayer races | JavaScript · Canvas | [open](https://dont-touch-the-ground.vercel.app) | 2026‑11‑27 |
 | [**normalize-website**](https://github.com/monishrajax/normalize-website) | Storefront for a single-product launch with Razorpay checkout | React · Express · Supabase | [open](https://www.normalize.world) | 2026‑11‑26 |
 | [**Smart-Resume-Job-Matching-Information-Retrieval-System**](https://github.com/monishrajax/Smart-Resume-Job-Matching-Information-Retrieval-System) | Ranks resumes against a job description (TF-IDF + cosine) | Flask · React · scikit-learn | — | 2026‑04‑06 |
